@@ -1,0 +1,46 @@
+name: 提交站点
+description: 推荐一个「有需求但很多人不知道」的网站、开源项目或工具
+title: "[站点] "
+labels: ["提交"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 站点名称
+      placeholder: 例如：Photopea
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 链接
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得收录
+      description: 说清它解决什么需求、替代了什么收费产品、有什么坑
+      placeholder: 例如：网页版 PS，能直接开 PSD，替代 Photoshop
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 网页工具
+        - 开源项目 / GitHub
+        - 下载资源
+        - 账号 / 卡网 / 接码
+        - 网络通道
+        - 教程 / 测评文章
+        - 其他
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 自查
+      options:
+        - label: 我确认这个站当前可以正常打开
+        - label: 这不是人人皆知的大站（微信、淘宝、百度这类不收）
